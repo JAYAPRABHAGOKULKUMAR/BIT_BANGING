@@ -1,0 +1,13 @@
+dist/
+build/
+nbproject/private/
+
+*.o
+*.d
+*.elf
+*.hex
+*.map
+
+*.log
+.DS_Store
+Thumbs.db
